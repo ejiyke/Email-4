@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectNigeria Re-engagement Email</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #edf1ea;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #1f2b25;
+        }
+        .email-wrapper {
+            width: 100%;
+            table-layout: fixed;
+            background-color: #edf1ea;
+            padding: 20px 0;
+        }
+        .email-content {
+            max-width: 640px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+        }
+        .hero {
+            background-color: #6aaa11;
+            text-align: center;
+            padding: 24px 20px;
+        }
+        .logo {
+            margin: 0 auto 12px;
+            display: inline-block;
+        }
+        .logo img {
+            width: 160px;
+            max-width: 100%;
+            height: auto;
+        }
+        .hero h1 {
+            margin: 0;
+            font-size: 32px;
+            color: #ffffff;
+            line-height: 1.1;
+        }
+        .hero p {
+            margin: 12px auto 0;
+            font-size: 16px;
+            color: #f4f9eb;
+            max-width: 520px;
+            line-height: 1.6;
+        }
+        .main {
+            padding: 30px 24px 24px;
+        }
+        .intro-card {
+            background-color: #f7f9f4;
+            border: 1px solid #dee3d5;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 18px;
+        }
+        .intro-card p {
+            margin: 0;
+            line-height: 1.7;
+            color: #4a5948;
+        }
+        .alert-box {
+            display: flex;
+            align-items: flex-start;
+            background-color: #fdece8;
+            border: 1px solid #f4c1b9;
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin: 18px 0;
+        }
+        .alert-box span {
+            font-size: 18px;
+            line-height: 1.1;
+            margin-right: 10px;
+            color: #b93321;
+        }
+        .alert-box p {
+            margin: 0;
+            color: #803126;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .button-wrap {
+            text-align: center;
+            margin: 26px 0 16px;
+        }
+        .button {
+            display: inline-block;
+            background-color: #8fc719;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .small-text {
+            color: #6b755f;
+            font-size: 13px;
+            text-align: center;
+            margin-top: 4px;
+        }
+        .section-title {
+            margin: 0 0 18px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #1f2b25;
+        }
+        .section-subtitle {
+            margin: 0 0 24px;
+            color: #6b755f;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .feature-grid {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .feature-card {
+            background-color: #ffffff;
+            border: 1px solid #e3e8dc;
+            border-radius: 16px;
+            padding: 20px;
+            vertical-align: top;
+            width: 50%;
+        }
+        .feature-image {
+            display: block;
+            width: 56px;
+            height: auto;
+            margin-bottom: 14px;
+            border-radius: 14px;
+            object-fit: contain;
+        }
+        .feature-card h3 {
+            margin: 0 0 10px;
+            font-size: 16px;
+            color: #1f2b25;
+        }
+        .feature-card p {
+            margin: 0;
+            color: #5b6957;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+        .feature-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 12px;
+            color: #8fc719;
+            font-weight: bold;
+            font-size: 14px;
+            text-decoration: none;
+        }
+        .footer {
+            background-color: #f5f8f1;
+            padding: 20px 24px 28px;
+            border-top: 1px solid #dde2d3;
+            border-bottom-left-radius: 16px;
+            border-bottom-right-radius: 16px;
+        }
+        .footer p,
+        .footer a {
+            margin: 0;
+            color: #6b755f;
+            font-size: 13px;
+            line-height: 1.7;
+            text-decoration: none;
+        }
+        .footer-links {
+            margin: 16px 0 4px;
+            text-align: center;
+            font-size: 13px;
+            color: #6b755f;
+        }
+        .footer-links a {
+            margin: 0 8px;
+            color: #6b755f;
+        }
+        .footer-copy {
+            text-align: center;
+            margin-top: 12px;
+            color: #7a856d;
+            font-size: 12px;
+        }
+        @media screen and (max-width: 600px) {
+            .main {
+                padding: 24px 18px 20px;
+            }
+            .feature-card {
+                display: block;
+                width: 100%;
+                margin-bottom: 16px;
+            }
+            .feature-grid td {
+                display: block;
+                width: 100%;
+                padding: 0;
+            }
+            .feature-grid {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table class="email-wrapper" cellpadding="0" cellspacing="0" role="presentation">
+        <tr>
+            <td align="center">
+                <table class="email-content" cellpadding="0" cellspacing="0" role="presentation">
+                    <tr>
+                        <td class="hero">
+                            <div class="logo">
+                                <img src="https://via.placeholder.com/200x40?text=ConnectNigeria" alt="ConnectNigeria" />
+                            </div>
+                            <h1>We've missed you!</h1>
+                            <p>Welcome back to the ConnectNigeria community.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="main">
+                            <div class="intro-card">
+                                <p>Hi [First Name],<br><br>We've missed you! ConnectNigeria has new products, services, and exciting features waiting for you.</p>
+                            </div>
+                            <div class="alert-box">
+                                <span>⚠</span>
+                                <p>Your account has been inactive for over 1 year.</p>
+                            </div>
+                            <p style="margin: 0; line-height: 1.7; color: #4a5948; font-size: 14px;">
+                                Please log in within the next 7 days to keep your account active and update your business information. After 7 days, your account will be deactivated and deleted.
+                            </p>
+                            <div class="button-wrap">
+                                <a href="#" class="button">Log In to ConnectNigeria</a>
+                            </div>
+                            <p class="small-text">You can always create a new account in the future if needed.</p>
+                            <h2 class="section-title">What's new since you left</h2>
+                            <p class="section-subtitle">A few things worth coming back for.</p>
+                            <table class="feature-grid" cellpadding="0" cellspacing="16" role="presentation">
+                                <tr>
+                                    <td class="feature-card">
+                                        <img class="feature-image" src="img/quote_request.png" alt="Quote Request">
+                                        <h3>Quote Request</h3>
+                                        <p>Find services without hassles. Say what you need, and we'll bring the providers in just a few clicks.</p>
+                                        <a href="#" class="feature-link">Learn More →</a>
+                                    </td>
+                                    <td class="feature-card">
+                                        <img class="feature-image" src="img/Bizmix.png" alt="Bizmix">
+                                        <h3>Bizmix</h3>
+                                        <p>Business Mixer is an exclusive gathering of business professionals in Nigeria.</p>
+                                        <a href="#" class="feature-link">Learn More →</a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-card">
+                                        <img class="feature-image" src="img/ClubConnect.png" alt="Club Connect">
+                                        <h3>Club Connect</h3>
+                                        <p>Join Nigeria's premier business networking club and unlock opportunities for growth.</p>
+                                        <a href="#" class="feature-link">Learn More →</a>
+                                    </td>
+                                    <td class="feature-card">
+                                        <img class="feature-image" src="img/Articles.png" alt="Articles">
+                                        <h3>Articles</h3>
+                                        <p>Get the latest news across tech, business, entertainment, sports, politics right at your fingertips.</p>
+                                        <a href="#" class="feature-link">Learn More →</a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="feature-card">
+                                        <img class="feature-image" src="img/CN_TV.png" alt="CNtv">
+                                        <h3>CNtv</h3>
+                                        <p>With Connect Nigeria TV, we try to narrow down the broad view of a topic to be specific.</p>
+                                        <a href="#" class="feature-link">Learn More →</a>
+                                    </td>
+                                    <td class="feature-card">
+                                        <img class="feature-image" src="img/Talent_NG.png" alt="TalentNG">
+                                        <h3>TalentNG</h3>
+                                        <p>Access opportunities, talents and mentorship to level up your skills.</p>
+                                        <a href="#" class="feature-link">Learn More →</a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" class="feature-card" style="width:100%;">
+                                        <img class="feature-image" src="img/ads_ng.png" alt="AdsNG">
+                                        <h3>AdsNG</h3>
+                                        <p>Bring your brand to life with creative design solutions for social media, branding, marketing campaigns, and business promotions that help you stand out.</p>
+                                        <a href="#" class="feature-link">Learn More →</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            <p style="margin: 20px 0 0; font-size: 14px; color: #4a5948; line-height: 1.7;">Best regards,<br>The ConnectNigeria Team</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="footer">
+                            <div class="footer-links">
+                                <a href="#">Help Center</a> •
+                                <a href="#">Contact Us</a> •
+                                <a href="#">Unsubscribe</a>
+                            </div>
+                            <p class="footer-copy">© 2026 ConnectNigeria. All rights reserved.</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
